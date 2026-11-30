@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="public/icon.png" alt="Streamline Logo" width="84" />
+<img src="electron/icon.png" alt="Streamline Logo" width="84" />
 
 # STREAMLINE
 
