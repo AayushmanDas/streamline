@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build & Release Outputs
+dist/
+dist-electron/
+release/
+*.exe
+
+# Logs & OS Artifacts
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Local Editor & Temp Scripts
+.vscode/
+.idea/
+inspect_*.mjs
